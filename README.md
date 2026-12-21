@@ -29,6 +29,6 @@ To become a skilled Software Engineer by continuously learning, building real-wo
 
 ### 🤝 Connect With Me
 - LinkedIn: (https://www.linkedin.com/in/sameera-bee-kammugari-a878883a2)
-- GitHub: YOUR_GITHUB_PROFILE_URL
+- GitHub: (https://github.com/Kammugarisameera)
 
 **Learning, Building, and Growing Every Day!**
