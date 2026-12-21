@@ -28,7 +28,7 @@ I am a Computer Science and Engineering student passionate about software develo
 To become a skilled Software Engineer by continuously learning, building real-world projects, and improving my problem-solving skills.
 
 ### 🤝 Connect With Me
-- LinkedIn: YOUR_LINKEDIN_URL
+- LinkedIn: (https://www.linkedin.com/in/sameera-bee-kammugari-a878883a2)
 - GitHub: YOUR_GITHUB_PROFILE_URL
 
 **Learning, Building, and Growing Every Day!**
